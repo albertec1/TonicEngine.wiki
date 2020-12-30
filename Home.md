@@ -1,7 +1,6 @@
 # Cookie Engine (TonicEngine fork)
 
-[[Images/Test_image.jpg]]
-
+![image1]https://github.com/albertec1/TonicEngine/blob/CookieEngine/Images/Test_image.jpg?raw=true)
 [CookieEngine](https://github.com/albertec1/TonicEngine) Little engine developed for the subject of Game Engines (Design and Development of videogames -  CITM UPC Barcelona)
 
 ## Information
